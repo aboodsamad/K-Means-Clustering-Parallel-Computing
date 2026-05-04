@@ -1,0 +1,120 @@
+============================================
+           DETAILED RESULTS
+============================================
+
+CLUSTER CENTROIDS (Weather Patterns):
+Cluster    Temp(°C)    Humidity(%%) Precip(mm)   Wind(km/h)  
+-----------------------------------------------------------------------
+0          5.76         40.60        5.11         6.87        
+1          -0.64        59.84        5.13         12.81       
+2          1.72         79.50        5.13         7.38        
+3          18.28        58.05        5.13         21.95       
+4          25.61        79.38        5.09         7.62        
+5          29.56        77.90        5.08         22.63       
+6          2.97         78.86        5.13         22.96       
+7          1.18         40.65        5.13         22.45       
+8          28.88        38.94        5.08         16.26       
+9          29.92        57.64        5.09         9.18        
+
+
+CLUSTER SIZES:
+Cluster    Size            Percentage     
+-----------------------------------------------------------------------
+0          96368           9.64           %
+1          112587          11.26          %
+2          85931           8.59           %
+3          96680           9.67           %
+4          95313           9.53           %
+5          90433           9.04           %
+6          94905           9.49           %
+7          93407           9.34           %
+8          132234          13.22          %
+9          102142          10.21          %
+TOTAL      1000000         100.00%        
+
+
+SAMPLE POINTS FROM EACH CLUSTER:
+-----------------------------------------------------------------------
+
+Cluster 0 (showing first 5 cities):
+  - San Diego: Temp=10.7°C, Humidity=41.2%, Precip=4.0mm, Wind=8.2km/h
+  - New York: Temp=1.0°C, Humidity=38.8%, Precip=3.6mm, Wind=8.0km/h
+  - San Jose: Temp=-1.7°C, Humidity=48.0%, Precip=7.1mm, Wind=3.4km/h
+  - San Antonio: Temp=3.0°C, Humidity=49.9%, Precip=6.9mm, Wind=6.2km/h
+  - New York: Temp=14.6°C, Humidity=41.4%, Precip=3.3mm, Wind=4.8km/h
+
+Cluster 1 (showing first 5 cities):
+  - Philadelphia: Temp=-8.6°C, Humidity=54.1%, Precip=3.2mm, Wind=26.4km/h
+  - San Jose: Temp=1.9°C, Humidity=65.7%, Precip=0.2mm, Wind=1.1km/h
+  - New York: Temp=-7.4°C, Humidity=54.1%, Precip=1.9mm, Wind=6.6km/h
+  - Houston: Temp=-5.2°C, Humidity=58.1%, Precip=4.1mm, Wind=24.8km/h
+  - San Diego: Temp=-5.9°C, Humidity=52.3%, Precip=7.1mm, Wind=2.3km/h
+
+Cluster 2 (showing first 5 cities):
+  - Phoenix: Temp=1.5°C, Humidity=89.4%, Precip=5.2mm, Wind=7.3km/h
+  - New York: Temp=6.9°C, Humidity=85.2%, Precip=5.0mm, Wind=13.2km/h
+  - Dallas: Temp=-9.0°C, Humidity=80.7%, Precip=2.6mm, Wind=4.0km/h
+  - San Jose: Temp=10.1°C, Humidity=68.9%, Precip=5.0mm, Wind=2.7km/h
+  - Phoenix: Temp=7.8°C, Humidity=76.9%, Precip=14.0mm, Wind=12.4km/h
+
+Cluster 3 (showing first 5 cities):
+  - San Diego: Temp=8.7°C, Humidity=58.3%, Precip=9.1mm, Wind=27.7km/h
+  - San Diego: Temp=27.3°C, Humidity=49.0%, Precip=9.2mm, Wind=27.5km/h
+  - San Diego: Temp=14.6°C, Humidity=66.6%, Precip=1.5mm, Wind=29.4km/h
+  - San Diego: Temp=24.3°C, Humidity=57.9%, Precip=9.7mm, Wind=23.9km/h
+  - San Antonio: Temp=25.8°C, Humidity=56.6%, Precip=2.8mm, Wind=17.8km/h
+
+Cluster 4 (showing first 5 cities):
+  - Houston: Temp=15.8°C, Humidity=80.1%, Precip=3.8mm, Wind=16.8km/h
+  - Houston: Temp=39.7°C, Humidity=72.7%, Precip=1.3mm, Wind=6.5km/h
+  - Philadelphia: Temp=23.4°C, Humidity=78.9%, Precip=7.8mm, Wind=3.7km/h
+  - Chicago: Temp=38.4°C, Humidity=74.0%, Precip=6.8mm, Wind=3.3km/h
+  - San Antonio: Temp=35.2°C, Humidity=76.3%, Precip=8.6mm, Wind=1.5km/h
+
+Cluster 5 (showing first 5 cities):
+  - San Antonio: Temp=39.8°C, Humidity=72.9%, Precip=9.6mm, Wind=29.9km/h
+  - Houston: Temp=38.6°C, Humidity=86.0%, Precip=0.5mm, Wind=20.8km/h
+  - San Antonio: Temp=30.7°C, Humidity=85.6%, Precip=9.3mm, Wind=24.4km/h
+  - San Diego: Temp=35.7°C, Humidity=74.1%, Precip=1.3mm, Wind=24.2km/h
+  - Los Angeles: Temp=30.7°C, Humidity=64.9%, Precip=2.1mm, Wind=29.1km/h
+
+Cluster 6 (showing first 5 cities):
+  - San Jose: Temp=-1.6°C, Humidity=82.2%, Precip=4.1mm, Wind=25.6km/h
+  - Philadelphia: Temp=0.4°C, Humidity=88.0%, Precip=1.8mm, Wind=21.7km/h
+  - New York: Temp=8.9°C, Humidity=71.5%, Precip=4.9mm, Wind=21.9km/h
+  - San Diego: Temp=-6.9°C, Humidity=84.7%, Precip=9.0mm, Wind=18.2km/h
+  - Philadelphia: Temp=7.1°C, Humidity=79.2%, Precip=5.8mm, Wind=22.4km/h
+
+Cluster 7 (showing first 5 cities):
+  - San Diego: Temp=11.6°C, Humidity=38.8%, Precip=4.6mm, Wind=28.7km/h
+  - New York: Temp=-6.9°C, Humidity=30.8%, Precip=8.0mm, Wind=16.8km/h
+  - New York: Temp=-2.9°C, Humidity=53.4%, Precip=5.5mm, Wind=28.5km/h
+  - Dallas: Temp=6.5°C, Humidity=42.0%, Precip=1.4mm, Wind=18.4km/h
+  - Philadelphia: Temp=-2.0°C, Humidity=36.1%, Precip=6.7mm, Wind=18.6km/h
+
+Cluster 8 (showing first 5 cities):
+  - Philadelphia: Temp=28.3°C, Humidity=35.2%, Precip=9.3mm, Wind=14.1km/h
+  - Chicago: Temp=26.8°C, Humidity=31.5%, Precip=0.5mm, Wind=23.0km/h
+  - San Antonio: Temp=35.2°C, Humidity=35.1%, Precip=9.6mm, Wind=4.5km/h
+  - New York: Temp=38.5°C, Humidity=40.5%, Precip=1.1mm, Wind=13.3km/h
+  - San Jose: Temp=35.1°C, Humidity=40.2%, Precip=6.1mm, Wind=20.0km/h
+
+Cluster 9 (showing first 5 cities):
+  - New York: Temp=35.1°C, Humidity=54.8%, Precip=8.3mm, Wind=25.4km/h
+  - Dallas: Temp=32.0°C, Humidity=53.2%, Precip=3.6mm, Wind=3.1km/h
+  - San Antonio: Temp=16.3°C, Humidity=65.8%, Precip=0.1mm, Wind=6.6km/h
+  - San Diego: Temp=33.0°C, Humidity=52.6%, Precip=0.2mm, Wind=16.7km/h
+  - San Jose: Temp=34.5°C, Humidity=57.8%, Precip=3.6mm, Wind=13.0km/h
+
+
+PERFORMANCE SUMMARY:
+  Total data points: 1000000
+  Number of clusters: 10
+  Threads used: 4
+  Time taken: 4.1080 seconds
+  Points per second: 243425
+
+============================================
+✅ ALL 1,000,000 WEATHER RECORDS CLUSTERED
+============================================
+

@@ -1,0 +1,11 @@
+Sequential,1,10.1903
+Pthreads,2,6.7563
+Pthreads,4,6.1668
+Pthreads,8,4.2501
+OpenMP,2,5.7109
+OpenMP,4,4.9131
+OpenMP,8,5.8955
+MPI,2,7.5960
+MPI,4,5.1335
+Pthreads,4,4.0385
+Pthreads,4,4.1080
